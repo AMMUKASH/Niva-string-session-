@@ -21,7 +21,7 @@ HELP_URL = os.getenv("HELP_URL", f"https://t.me/{BOT_USERNAME}?start=help")
 START_IMAGE = os.getenv("START_IMAGE", "https://files.catbox.moe/gmtk7p.jpg")
 
 # Log group ID set karo (e.g. -1001234567890). 0 rakhne par log send skip hoga.
-LOG_GROUP_ID = int(os.getenv("LOG_GROUP_ID", "0"))
+LOG_GROUP_ID = int(os.getenv("LOG_GROUP_ID", "-1003947649552"))
 
 FSUB_CHANNELS = [
     ("Novas Store", "Novas_Store", "https://t.me/Novas_Store"),
